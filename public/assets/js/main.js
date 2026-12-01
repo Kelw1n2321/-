@@ -130,6 +130,8 @@
   // Форма заявки: пока без сервера — собирает письмо и открывает почтовый клиент
   const form = $("[data-form]");
   if (form) {
+    const fields = $(".form__fields", form);
+    const fallback = $("[data-form-fallback]", form);
     const shownAt = Date.now();
     let lastSent = 0;
     form.addEventListener("submit", e => {
@@ -151,5 +153,8 @@
       $("[data-form-ok]", form).hidden = false;
       location.href = `mailto:info@profood.ru?subject=${encodeURIComponent("Заявка с сайта")}&body=${encodeURIComponent(body)}`;
     });
+    fields.disabled = false;
+    fields.hidden = false;
+    fallback.hidden = true;
   }
 })();

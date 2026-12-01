@@ -15,7 +15,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; frame-src https://yandex.ru; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="stylesheet" href="assets/css/fonts.css?v=22b1ef530d">
-<link rel="stylesheet" href="assets/css/style.css?v=afb0794706">
+<link rel="stylesheet" href="assets/css/style.css?v=785c2ed724">
 </head>
 <body>
 <a class="skip" href="#main">К основному содержанию</a>
@@ -52,17 +52,20 @@
       <h2 class="h3 mt">Руководство</h2>
       <ul class="team"><li class="person"><b>Асманский<br>Евгений Алексеевич</b><span>Генеральный директор</span></li><li class="person"><b>Асманский<br>Алексей Георгиевич</b><span>Главный инженер проекта</span></li><li class="person"><b>Пименов<br>Виктор Петрович</b><span>Главный инженер проекта</span></li><li class="person"><b>Скляров<br>Андрей Александрович</b><span>Главный инженер проекта</span></li></ul>
     </div>
-    <form class="form" id="form" data-form novalidate>
+    <form class="form" id="form" data-form method="post" novalidate>
       <h2 class="h3">Заявка на проектирование</h2>
-      <p class="form__lead">Опишите объект в двух словах — мы свяжемся с вами.</p>
-      <label class="fld"><span>Имя</span><input name="name" required maxlength="100" autocomplete="name"></label>
-      <label class="fld"><span>Телефон или e-mail</span><input name="contact" required maxlength="120" autocomplete="email"></label>
-      <label class="fld"><span>Организация</span><input name="org" maxlength="150" autocomplete="organization"></label>
-      <label class="fld fld--hp" aria-hidden="true"><span>Сайт</span><input name="website" tabindex="-1" autocomplete="off"></label>
-      <label class="fld"><span>Задача</span><textarea name="msg" rows="4" maxlength="2000" placeholder="Тип объекта, мощность, стадия, сроки"></textarea></label>
-      <label class="consent"><input type="checkbox" name="consent" required><span>Даю <a href="privacy.html#consent" target="_blank" rel="noopener">согласие на обработку персональных данных</a> в соответствии с <a href="privacy.html" target="_blank" rel="noopener">политикой</a></span></label>
-      <button class="btn btn--block" type="submit">Отправить заявку</button>
-      <p class="form__ok" data-form-ok hidden>Сейчас откроется почтовая программа с готовым письмом.</p>
+      <p data-form-fallback>Если форма недоступна, напишите нам на <a href="mailto:info@profood.ru">info@profood.ru</a>.</p>
+      <fieldset class="form__fields" disabled hidden>
+        <p class="form__lead">Опишите объект в двух словах — мы свяжемся с вами.</p>
+        <label class="fld"><span>Имя</span><input name="name" required maxlength="100" autocomplete="name"></label>
+        <label class="fld"><span>Телефон или e-mail</span><input name="contact" required maxlength="120" autocomplete="email"></label>
+        <label class="fld"><span>Организация</span><input name="org" maxlength="150" autocomplete="organization"></label>
+        <label class="fld fld--hp" aria-hidden="true"><span>Сайт</span><input name="website" tabindex="-1" autocomplete="off"></label>
+        <label class="fld"><span>Задача</span><textarea name="msg" rows="4" maxlength="2000" placeholder="Тип объекта, мощность, стадия, сроки"></textarea></label>
+        <label class="consent"><input type="checkbox" name="consent" required><span>Даю <a href="privacy.html#consent" target="_blank" rel="noopener">согласие на обработку персональных данных</a> в соответствии с <a href="privacy.html" target="_blank" rel="noopener">политикой</a></span></label>
+        <button class="btn btn--block" type="submit">Отправить заявку</button>
+        <p class="form__ok" data-form-ok hidden>Сейчас откроется почтовая программа с готовым письмом.</p>
+      </fieldset>
     </form>
   </div>
 </section>
@@ -122,6 +125,6 @@
   <figure class="lb__fig"><img alt="" data-lb-img><figcaption data-lb-cap></figcaption></figure>
   <button class="lb__nav lb__next" data-lb-next aria-label="Следующее">›</button>
 </div>
-<script src="assets/js/main.js?v=0fe6896890" defer></script>
+<script src="assets/js/main.js?v=948d7011a4" defer></script>
 </body>
 </html>

@@ -344,6 +344,8 @@ b, strong { font-weight: 500; }
 .form { background: var(--ink); color: #fff; padding: clamp(28px, 4vw, 44px); position: relative; }
 .form::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 3px; background: var(--accent); }
 .form .h3 { color: #fff; }
+.form__fields { border: 0; margin: 0; padding: 0; min-width: 0; }
+.form [data-form-fallback] a { color: var(--accent); }
 .form__lead { color: rgba(255,255,255,.65); margin-bottom: 24px; }
 .fld { display: block; margin-bottom: 16px; }
 .fld span { display: block; font-size: 13px; color: rgba(255,255,255,.7); margin-bottom: 6px; }
